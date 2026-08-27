@@ -1,0 +1,55 @@
+.page-index {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 80rpx 40rpx;
+}
+
+.logo-area {
+  text-align: center;
+  margin-bottom: 80rpx;
+}
+.app-name {
+  display: block;
+  font-size: 56rpx;
+  font-weight: 700;
+  color: #4CAF50;
+  margin-bottom: 16rpx;
+}
+.app-subtitle {
+  font-size: 26rpx;
+  color: #8e8e93;
+}
+
+.role-select {
+  width: 100%;
+}
+.role-card {
+  background: #ffffff;
+  border-radius: 24rpx;
+  padding: 48rpx 40rpx;
+  margin-bottom: 32rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.2s;
+}
+.role-card:active {
+  transform: scale(0.97);
+}
+.role-icon {
+  display: block;
+  font-size: 72rpx;
+  margin-bottom: 16rpx;
+}
+.role-title {
+  display: block;
+  font-size: 36rpx;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+}
+.role-desc {
+  font-size: 24rpx;
+  color: #8e8e93;
+}

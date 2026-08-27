@@ -1,0 +1,60 @@
+.page-family {
+  padding-bottom: 140rpx;
+}
+
+.device-bar {
+  display: flex;
+  align-items: center;
+  padding: 16rpx 32rpx;
+  font-size: 22rpx;
+  gap: 8rpx;
+}
+.device-bar.online { color: #4CAF50; }
+.device-bar.offline { color: #FF3B30; }
+.bar-sep { color: #c7c7cc; }
+.bar-time { color: #8e8e93; margin-left: auto; }
+
+.card {
+  background: #ffffff;
+  border-radius: 16rpx;
+  padding: 32rpx;
+  margin: 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.08);
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+.card-title {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.hr-big {
+  display: flex;
+  align-items: baseline;
+  gap: 8rpx;
+}
+.hr-number {
+  font-size: 80rpx;
+  font-weight: 700;
+  color: #4CAF50;
+}
+.hr-unit {
+  font-size: 28rpx;
+  color: #8e8e93;
+}
+.hr-range {
+  margin-top: 8rpx;
+}
+
+.med-summary {
+  display: flex;
+  justify-content: space-between;
+  padding: 12rpx 0;
+  font-size: 28rpx;
+  border-bottom: 1rpx solid #e5e5ea;
+}
+.med-summary:last-child { border-bottom: none; }

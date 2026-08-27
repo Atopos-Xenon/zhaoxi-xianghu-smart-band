@@ -1,0 +1,9 @@
+var date = function (ts) {
+  var d = getDate(ts)
+  return d.getHours() + ':' + (d.getMinutes() < 10 ? '0' : '') + d.getMinutes()
+}
+var fullDate = function (ts) {
+  var d = getDate(ts)
+  return (d.getMonth() + 1) + '/' + d.getDate() + ' ' + date(ts)
+}
+module.exports = { date: date, fullDate: fullDate }

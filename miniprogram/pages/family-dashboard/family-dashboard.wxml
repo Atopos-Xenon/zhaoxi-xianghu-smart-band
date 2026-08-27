@@ -1,0 +1,39 @@
+<view class="page-family">
+  <view class="device-bar {{deviceStatus.online ? 'online' : 'offline'}}">
+    <view class="{{deviceStatus.online ? 'dot-online' : 'dot-offline'}}"></view>
+    <text>{{deviceStatus.online ? '手环在线' : '手环离线'}}</text>
+    <text class="bar-sep">·</text>
+    <text>电量 {{deviceStatus.battery || 85}}%</text>
+    <text class="bar-sep">·</text>
+    <text class="bar-time">上次更新: {{deviceStatus.lastSeen || '刚刚'}}</text>
+  </view>
+
+  <view class="card">
+    <view class="card-header">
+      <text class="card-title">❤️ 实时心率</text>
+      <text class="tag {{healthData.heartRateStatus === 'normal' ? 'tag-success' : healthData.heartRateStatus === 'high' ? 'tag-warning' : 'tag-danger'}}">
+        {{healthData.heartRateStatus === 'normal' ? '正常' : healthData.heartRateStatus === 'high' ? '偏高' : '偏低'}}
+      </text>
+    </view>
+    <view class="hr-big">
+      <text class="hr-number">{{healthData.heartRate || 72}}</text>
+      <text class="hr-unit">BPM</text>
+    </view>
+    <view class="hr-range">
+      <text style="font-size:24rpx;color:#8e8e93">静息范围 60-100 BPM</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <text class="card-title" style="display:block;margin-bottom:20rpx">💊 今日用药</text>
+    <block wx:if="{{medicationList.length === 0}}">
+      <text style="font-size:28rpx;color:#8e8e93">暂未设置用药提醒</text>
+    </block>
+    <block wx:else>
+      <view class="med-summary" wx:for="{{medicationList}}" wx:key="id">
+        <text>{{item.name}} {{item.time}}</text>
+        <text>{{item.taken ? '✅' : '❌'}}</text>
+      </view>
+    </block>
+  </view>
+</view>

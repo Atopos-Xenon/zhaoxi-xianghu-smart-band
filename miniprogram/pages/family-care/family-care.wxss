@@ -1,0 +1,70 @@
+.page-family {
+  padding-bottom: 140rpx;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16rpx;
+  padding: 32rpx;
+  margin: 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.08);
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+.card-title {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+.add-btn {
+  background: #4CAF50;
+  color: #fff;
+  font-size: 24rpx;
+  padding: 10rpx 24rpx;
+  border-radius: 24rpx;
+}
+
+.med-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #e5e5ea;
+}
+.med-row:last-child { border-bottom: none; }
+.med-info { display: flex; flex-direction: column; }
+.med-name { font-size: 30rpx; font-weight: 500; }
+.med-time { font-size: 24rpx; color: #8e8e93; margin-top: 4rpx; }
+.med-actions { display: flex; align-items: center; gap: 16rpx; }
+.med-status-badge { padding: 8rpx 16rpx; border-radius: 16rpx; font-size: 22rpx; }
+.med-status-badge.done { background: #e8f5e9; }
+.med-status-badge.pending { background: #fff3e0; }
+.del-btn {
+  font-size: 22rpx;
+  color: #FF3B30;
+  background: none;
+  border: 1rpx solid #FF3B30;
+  padding: 6rpx 16rpx;
+  border-radius: 16rpx;
+}
+
+.timeline { padding-left: 16rpx; }
+.tl-item { display: flex; align-items: flex-start; margin-bottom: 20rpx; }
+.tl-dot {
+  width: 16rpx; height: 16rpx; border-radius: 50%;
+  background: #4CAF50; margin-top: 8rpx; margin-right: 20rpx; flex-shrink: 0;
+}
+.tl-content { display: flex; flex-direction: column; }
+.tl-time { font-size: 24rpx; color: #8e8e93; }
+.tl-text { font-size: 28rpx; }
+
+.weekly-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.weekly-left { display: flex; align-items: center; gap: 24rpx; }
+.weekly-icon { font-size: 56rpx; }

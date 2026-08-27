@@ -1,0 +1,84 @@
+.page-elderly {
+  padding-bottom: 140rpx;
+}
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48rpx 32rpx;
+}
+.status-tag {
+  margin-top: 12rpx;
+}
+
+.med-card {
+  padding: 32rpx;
+  margin: 24rpx;
+  background: #ffffff;
+  border-radius: 16rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.08);
+}
+.med-item {
+  display: flex;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #e5e5ea;
+}
+.med-item:last-child {
+  border-bottom: none;
+}
+.med-name {
+  flex: 1;
+  font-size: 36rpx;
+  font-weight: 500;
+}
+.med-time {
+  font-size: 32rpx;
+  color: #8e8e93;
+  margin-right: 24rpx;
+}
+.med-status {
+  font-size: 36rpx;
+}
+
+.sos-feedback {
+  background: #fff5f5;
+  border: 2rpx solid #FF3B30;
+  animation: pulse 1.5s infinite;
+  margin: 24rpx;
+  border-radius: 16rpx;
+  padding: 32rpx;
+}
+
+.voice-btn {
+  position: fixed;
+  bottom: 140rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #4CAF50;
+  color: #fff;
+  border-radius: 80rpx;
+  padding: 28rpx 64rpx;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 8rpx 24rpx rgba(76, 175, 80, 0.4);
+}
+.voice-btn:active {
+  opacity: 0.85;
+}
+.voice-icon {
+  font-size: 48rpx;
+  margin-right: 16rpx;
+}
+.voice-text {
+  font-size: 36rpx;
+  font-weight: 600;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16rpx;
+  padding: 32rpx;
+  margin: 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.08);
+}

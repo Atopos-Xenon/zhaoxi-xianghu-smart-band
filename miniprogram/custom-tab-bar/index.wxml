@@ -1,0 +1,30 @@
+<view class="tab-bar">
+  <block wx:if="{{role === 'elderly'}}">
+    <view class="tab-item {{selected === 0 ? 'active' : ''}}" bindtap="switchTab" data-index="0" data-path="/pages/elderly-home/elderly-home">
+      <text class="tab-icon">❤️</text>
+      <text class="tab-label">首页</text>
+    </view>
+    <view class="tab-item {{selected === 1 ? 'active' : ''}}" bindtap="switchTab" data-index="1" data-path="/pages/elderly-mine/elderly-mine">
+      <text class="tab-icon">⚙️</text>
+      <text class="tab-label">我的</text>
+    </view>
+  </block>
+  <block wx:elif="{{role === 'family'}}">
+    <view class="tab-item {{selected === 0 ? 'active' : ''}}" bindtap="switchTab" data-index="0" data-path="/pages/family-dashboard/family-dashboard">
+      <text class="tab-icon">🏠</text>
+      <text class="tab-label">首页</text>
+    </view>
+    <view class="tab-item {{selected === 1 ? 'active' : ''}}" bindtap="switchTab" data-index="1" data-path="/pages/family-alerts/family-alerts">
+      <text class="tab-icon">🔔</text>
+      <text class="tab-label">告警</text>
+    </view>
+    <view class="tab-item {{selected === 2 ? 'active' : ''}}" bindtap="switchTab" data-index="2" data-path="/pages/family-care/family-care">
+      <text class="tab-icon">💊</text>
+      <text class="tab-label">关怀</text>
+    </view>
+    <view class="tab-item {{selected === 3 ? 'active' : ''}}" bindtap="switchTab" data-index="3" data-path="/pages/family-mine/family-mine">
+      <text class="tab-icon">👤</text>
+      <text class="tab-label">我的</text>
+    </view>
+  </block>
+</view>

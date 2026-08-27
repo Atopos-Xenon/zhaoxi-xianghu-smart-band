@@ -1,0 +1,19 @@
+<view class="page-index">
+  <view class="logo-area">
+    <text class="app-name">朝夕相护</text>
+    <text class="app-subtitle">基于AI语音交互的智能养老监护手环</text>
+  </view>
+
+  <view class="role-select">
+    <view class="role-card" bindtap="selectRole" data-role="elderly">
+      <text class="role-icon">👴</text>
+      <text class="role-title">我是长辈</text>
+      <text class="role-desc">大字体 · 语音播报 · 极简操作</text>
+    </view>
+    <view class="role-card" bindtap="selectRole" data-role="family">
+      <text class="role-icon">👨‍👧</text>
+      <text class="role-title">我是子女</text>
+      <text class="role-desc">心率监测 · SOS告警 · 吃药管理</text>
+    </view>
+  </view>
+</view>

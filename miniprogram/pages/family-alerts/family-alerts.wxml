@@ -1,0 +1,24 @@
+<wxs src="../../utils/filters.wxs" module="fmt" />
+<view class="page-family">
+  <view wx:if="{{alerts.length === 0}}" class="empty-state">
+    <text class="empty-icon">✅</text>
+    <text class="empty-text">暂无告警，一切正常</text>
+  </view>
+
+  <view wx:for="{{alerts}}" wx:key="time" class="alert-card {{item.type === 'sos' ? 'sos' : item.type === 'fall' ? 'fall' : 'heart'}}"
+    bindtap="onAlertTap" data-index="{{index}}">
+    <view class="alert-header">
+      <text class="alert-type">
+        {{item.type === 'sos' ? '🆘 SOS紧急求救' : item.type === 'fall' ? '⚠️ 跌倒检测' : '❤️ 心率异常'}}
+      </text>
+      <text class="alert-time">{{fmt.fullDate(item.time)}}</text>
+    </view>
+    <view class="alert-detail">
+      <text>触发类型: {{item.triggerType === 'sos_key' ? 'SOS按键' : item.triggerType === 'fall' ? '跌倒检测' : '心率异常'}}</text>
+      <text wx:if="{{item.location}}">位置: {{item.location}}</text>
+    </view>
+    <view class="alert-action" wx:if="{{!item.read}}">
+      <text class="tag tag-danger">未读</text>
+    </view>
+  </view>
+</view>

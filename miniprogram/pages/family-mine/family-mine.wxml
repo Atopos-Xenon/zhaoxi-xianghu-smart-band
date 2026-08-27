@@ -1,0 +1,46 @@
+<view class="page-family">
+  <view class="card">
+    <text class="card-title" style="display:block;margin-bottom:20rpx">📱 手环绑定</text>
+    <view class="bind-status">
+      <view class="{{deviceStatus.online ? 'dot-online' : 'dot-offline'}}"></view>
+      <text>{{deviceStatus.online ? '设备已绑定 · 在线' : '设备离线'}}</text>
+    </view>
+    <view class="btn-bind" bindtap="onScanQRCode">扫码绑定新设备</view>
+  </view>
+
+  <view class="card">
+    <text class="card-title" style="display:block;margin-bottom:20rpx">👴 长辈信息</text>
+    <view class="info-row" bindtap="onEditField" data-field="name">
+      <text class="info-label">姓名</text>
+      <text class="info-value">{{elderInfo.name || '未设置'}}</text>
+    </view>
+    <view class="info-row" bindtap="onEditField" data-field="age">
+      <text class="info-label">年龄</text>
+      <text class="info-value">{{elderInfo.age || '未设置'}}</text>
+    </view>
+    <view class="info-row" bindtap="onEditField" data-field="medical">
+      <text class="info-label">健康备注</text>
+      <text class="info-value">{{elderInfo.medical || '未设置'}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <text class="card-title" style="display:block;margin-bottom:20rpx">🆘 紧急联系人</text>
+    <view class="info-row" bindtap="onEditField" data-field="contact">
+      <text class="info-label">联系电话</text>
+      <text class="info-value">{{elderInfo.contact || '未设置'}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <text class="card-title" style="display:block;margin-bottom:20rpx">ℹ️ 关于</text>
+    <view class="info-row" bindtap="onShowDisclaimer">
+      <text class="info-label">免责声明</text>
+      <text style="color:#c7c7cc;font-size:24rpx">›</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">版本</text>
+      <text class="info-value">V1.0.0</text>
+    </view>
+  </view>
+</view>

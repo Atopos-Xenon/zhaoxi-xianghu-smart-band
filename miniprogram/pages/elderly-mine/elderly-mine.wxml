@@ -1,0 +1,26 @@
+<view class="page-elderly-mine">
+  <view class="card">
+    <text class="card-title">设备状态</text>
+    <view class="row">
+      <text>连接状态</text>
+      <text>{{deviceStatus.online ? '已连接' : '离线'}}</text>
+    </view>
+    <view class="row">
+      <text>手环电量</text>
+      <text>{{deviceStatus.battery}}%</text>
+    </view>
+    <view class="row">
+      <text>最后同步</text>
+      <text>{{deviceStatus.lastSeen}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <text class="card-title">字体大小</text>
+    <view class="font-row">
+      <text class="font-item {{fontScale === 0.8 ? 'on' : ''}}" data-size="0.8" bindtap="setFontSize">小</text>
+      <text class="font-item {{fontScale === 1 ? 'on' : ''}}" data-size="1" bindtap="setFontSize">中</text>
+      <text class="font-item {{fontScale === 1.3 ? 'on' : ''}}" data-size="1.3" bindtap="setFontSize">大</text>
+    </view>
+  </view>
+</view>

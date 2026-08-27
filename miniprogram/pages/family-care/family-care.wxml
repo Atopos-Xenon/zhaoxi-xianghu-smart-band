@@ -1,0 +1,47 @@
+<view class="page-family">
+  <view class="card">
+    <view class="card-header">
+      <text class="card-title">💊 用药提醒</text>
+      <view class="add-btn" bindtap="onAddMedication">+ 添加</view>
+    </view>
+    <block wx:if="{{medicationList.length === 0}}">
+      <text style="font-size:28rpx;color:#8e8e93">点击添加提醒时间</text>
+    </block>
+    <view class="med-row" wx:for="{{medicationList}}" wx:key="id">
+      <view class="med-info">
+        <text class="med-name">{{item.name}}</text>
+        <text class="med-time">⏰ {{item.time}}</text>
+      </view>
+      <view class="med-actions">
+        <view class="med-status-badge {{item.taken ? 'done' : 'pending'}}">
+          <text>{{item.taken ? '✅ 已吃' : '⏳ 未吃'}}</text>
+        </view>
+        <view class="del-btn" bindtap="onDeleteMedication" data-id="{{item.id}}">删除</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <text class="card-title" style="display:block;margin-bottom:20rpx">📋 今日事件</text>
+    <view class="timeline">
+      <view class="tl-item" wx:for="{{timeline}}" wx:key="time">
+        <view class="tl-dot"></view>
+        <view class="tl-content">
+          <text class="tl-time">{{item.time}}</text>
+          <text class="tl-text">{{item.text}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card weekly-card" bindtap="onOpenWeeklyReport">
+    <view class="weekly-left">
+      <text class="weekly-icon">📊</text>
+      <view>
+        <text style="font-size:32rpx;font-weight:600">数据周报</text>
+        <text style="display:block;font-size:24rpx;color:#8e8e93">每周一早8:00推送</text>
+      </view>
+    </view>
+    <text style="font-size:40rpx;color:#c7c7cc">›</text>
+  </view>
+</view>

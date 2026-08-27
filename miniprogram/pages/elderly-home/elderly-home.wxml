@@ -1,0 +1,41 @@
+<view class="page-elderly" style="font-size: {{16 + fontScale * 20}}rpx">
+  <!-- 心率状态环 -->
+  <view class="card center">
+    <view class="status-ring {{healthData.heartRateStatus}}">
+      <text style="font-size: {{56 + fontScale * 40}}rpx; font-weight: 700;">{{healthData.heartRate}}</text>
+    </view>
+    <text style="margin-top:16rpx">每分钟心跳</text>
+    <view class="status-tag">
+      <text class="tag {{healthData.heartRateStatus === 'normal' ? 'tag-success' : healthData.heartRateStatus === 'high' ? 'tag-warning' : 'tag-danger'}}">
+        {{healthData.heartRateStatus === 'normal' ? '正常' : healthData.heartRateStatus === 'high' ? '偏高' : '偏低'}}
+      </text>
+    </view>
+  </view>
+
+  <!-- 吃药状态 -->
+  <view class="card med-card">
+    <text style="display:block;margin-bottom:16rpx;font-size:{{28 + fontScale * 20}}rpx;font-weight:600">💊 今日用药</text>
+    <block wx:if="{{medicationList.length === 0}}">
+      <text style="color:#8e8e93">暂无用药提醒</text>
+    </block>
+    <block wx:else>
+      <view class="med-item" wx:for="{{medicationList}}" wx:key="id">
+        <text class="med-name" style="font-size:{{24 + fontScale * 12}}rpx">{{item.name}}</text>
+        <text class="med-time" style="font-size:{{22 + fontScale * 10}}rpx">{{item.time}}</text>
+        <text class="med-status" style="font-size:{{24 + fontScale * 12}}rpx">{{item.taken ? '✅ 已吃' : '⏰ 即将'}}</text>
+      </view>
+    </block>
+  </view>
+
+  <!-- SOS 反馈 -->
+  <view class="card sos-feedback" wx:if="{{sosActive}}">
+    <text style="display:block;text-align:center;color:#FF3B30;font-size:{{28 + fontScale * 20}}rpx;font-weight:600">🆘 求助已发送</text>
+    <text style="display:block;text-align:center;margin-top:8rpx;color:#8e8e93">子女正在赶来，请保持镇定</text>
+  </view>
+
+  <!-- 语音播报按钮 -->
+  <view class="voice-btn" bindtap="onVoiceBroadcast">
+    <text class="voice-icon">🔊</text>
+    <text class="voice-text">点击收听播报</text>
+  </view>
+</view>

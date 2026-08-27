@@ -1,0 +1,42 @@
+.page-family {
+  padding-bottom: 140rpx;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16rpx;
+  padding: 32rpx;
+  margin: 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.08);
+}
+.card-title {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+.bind-status {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  font-size: 28rpx;
+  margin-bottom: 20rpx;
+}
+.btn-bind {
+  background: #007AFF;
+  color: #fff;
+  font-size: 28rpx;
+  padding: 16rpx 0;
+  border-radius: 16rpx;
+  width: 100%;
+  text-align: center;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid #e5e5ea;
+}
+.info-row:last-child { border-bottom: none; }
+.info-label { font-size: 28rpx; }
+.info-value { font-size: 28rpx; color: #8e8e93; }
